@@ -1,6 +1,6 @@
 ****📦 Project Title: ScaleXecutor – Intelligent Performance Scaling Utility for High-Volume DB Transaction Systems****
 
-![image alt](https://github.com/Kumar-sudi/-ScaleXecutor/blob/main/ChatGPT%20Image%20Apr%2020,%202025,%2009_10_27%20PM.png?raw=true)
+
 
 📘 Description:
 
@@ -11,6 +11,8 @@ ScaleXecutor is a dynamic performance-scaling utility designed for Data-based sy
 •	Defer or prioritize non-critical batches based on system performance thresholds
 •	Seamlessly resume BAU batch processing when system returns to normal
 •	Ensure zero disruption and intelligent resource usage during peak periods
+
+![image alt](https://github.com/Kumar-sudi/-ScaleXecutor/blob/main/ChatGPT%20Image%20Apr%2020,%202025,%2009_10_27%20PM.png?raw=true)
 
 🧠 Core Concepts:
 •	Intelligent Workload Thread Creation based on transaction ID's last 3 digits (mod-based logic)
