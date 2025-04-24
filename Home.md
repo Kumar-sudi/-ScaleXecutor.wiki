@@ -11,6 +11,7 @@ ScaleXecutor is a dynamic performance-scaling utility designed for Data-based sy
 •	Ensure zero disruption and intelligent resource usage during peak periods
 
 ![image alt]( https://github.com/Kumar-sudi/-ScaleXecutor/blob/main/Scalability_Design_Diagram_1.png?raw=true)
+![image alt]( https://github.com/Kumar-sudi/-ScaleXecutor/blob/main/Scalability_Design_Dia.jpg?raw=true)
 
 🧠 Core Concepts:
 •	Intelligent Workload Thread Creation based on transaction ID's last 3 digits (mod-based logic)
