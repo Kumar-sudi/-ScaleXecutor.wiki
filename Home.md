@@ -1,5 +1,7 @@
 ****📦 Project Title: ScaleXecutor – Intelligent Performance Scaling Utility for High-Volume DB Transaction Systems****
 
+![image alt](https://github.com/Kumar-sudi/-ScaleXecutor/blob/main/ChatGPT%20Image%20Apr%2020,%202025,%2009_10_27%20PM.png?raw=true)
+
 📘 Description:
 
 ScaleXecutor is a dynamic performance-scaling utility designed for Data-based systems handling high-volume transactions during peak BAU (Business as Usual) hours. It utilizes Linux shell scripting, Oracle PL/SQL, and DevOps automation to:
